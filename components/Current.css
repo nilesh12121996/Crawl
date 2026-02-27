@@ -1,0 +1,31 @@
+#map {
+    margin: 0;
+    padding: 0;
+    height: 300px;
+    width: 100%; 
+}
+#stops{
+    margin: 0;
+    padding: 0;
+    height: 600px;
+    width: 100%;
+    position: absolute;
+    top: 300px;
+}
+#stop_one{
+    top: 100px;
+    padding-left: 30px;
+    position: absolute;
+}
+#stop_two{
+    top: 100px;
+    padding-left: 30px;
+    position: absolute;
+}
+html,body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+          

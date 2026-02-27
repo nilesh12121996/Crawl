@@ -1,0 +1,20 @@
+#setup.sh
+
+1. Copy over the nvm and install it.
+2. Install the prefered verison of node. Currently Expo stable vesion for node supported is >12 and <13. hence node version 12.14.0
+3. Install Expo-cli on globale platform making it easier to run in other directory.
+4. `npm install` will install all of the project dependency listed in package.json file as well as package-lock.json
+5. `expo start` will start the project server for live editining. and will launch metro bundler (gui for various option of output).
+   For sortcuts possible option are web, android, ios. is option are set flag with --. I.e. `expo start --web` will start the web verison of the project.
+
+#app.js
+app will wait till the map api has respoded with data and then dependin on the user's login status show either login page or Sidebar page.
+
+#login.js
+user has the option to either login with google or facebook or skip. in the background user has been assigned uniqe id untill they identify with google id or facebook id as link to uniqe id.
+
+#sidebar.js
+Navigation bar with route option for user navigation thorught the app. default set to Home.js
+
+#home.js
+google map api loaded with user's current locaiton as well as buttons deeplinked with ride options loaded with current locaiton and next stop on route.

@@ -1,0 +1,119 @@
+.background {
+  background-image: -webkit-linear-gradient(#5ce1e6, #5ce1e6, #89d6a6, #fab700);
+  font-size: 1rem;
+  font-family: "Copperplate", Fantasy;
+  color: #1c1d21;
+  height: 100%;
+  margin: 0;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+h1 {
+  position: relative;
+  color: #1c1d21;
+  font-size: 7rem;
+  font-family: "Copperplate", Fantasy;
+  margin: auto;
+  top: -10px;
+}
+h2 {
+  font-family: "Copperplate", Fantasy;
+}
+.launchPage {
+  position: relative;
+  height: 80vh;
+  width: 100%;
+  display: flex;
+  font-family: "Copperplate", Fantasy;
+}
+
+.launchPage::before {
+  content: "";
+  background-image: url("https://i.pinimg.com/originals/86/df/18/86df1812069612ac13550e857427f4c5.png");
+  background-size: cover;
+  position: absolute;
+  background-attachment: fixed;
+
+  overflow: hidden;
+  top: 20px;
+
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  opacity: 0.4;
+  -webkit-clip-path: circle(180vh at 50% -80vh);
+}
+.launchInfo {
+  position: relative;
+  top: 130px;
+  color: #1c1d21;
+  font-size: 3rem;
+  font-family: "Copperplate", Fantasy;
+}
+.heading {
+  text-align: left;
+  font-size: 30px;
+  top: 90px;
+  left: 100px;
+  font-family: "Copperplate", Fantasy;
+  color: #1c1d21;
+}
+.ourMission {
+  position: relative;
+  top: 180px;
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  font-size: 20px;
+  color: #232220;
+  background-color: #fab700;
+  box-shadow: 0 0 113px 1px #fab700;
+  font-family: "Verdana", Sans-serif;
+  padding-top: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+}
+.creatorInfo {
+  position: relative;
+  top: 150px;
+  width: 100%;
+  margin: auto;
+  text-align: left;
+  font-size: 14px;
+  color: #232220;
+  background-color: #89ad97;
+  font-family: "Verdana", Sans-serif;
+}
+#logo {
+  position: relative;
+  width: 72px;
+  height: auto;
+  top: 30px;
+}
+#login {
+  position: absolute;
+  left: 50%;
+  top: 100px;
+  text-align: center;
+}
+#flogin {
+  position: absolute;
+  left: 50%;
+  top: 400px;
+  text-align: center;
+}
+#logout {
+  position: absolute;
+  left: 50%;
+  top: 100px;
+  text-align: center;
+  display: none;
+}
+#flogout {
+  position: absolute;
+  left: 50%;
+  top: 400px;
+  text-align: center;
+  display: none;
+}

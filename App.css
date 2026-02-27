@@ -1,0 +1,108 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  position: relative;
+  top: 30px;
+  /*background-color: #282c34;*/
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+.quick {
+  background-color: #282c34;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hide {
+  color: #61dafb;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+nav li {
+  float: left;
+  display: block;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+  background-color: #999;
+  background-color: #fab700;
+}
+.recom-header {
+  padding: 0;
+}
+.logout-heading {
+  text-align: left;
+  font-size: 30px;
+  top: 90px;
+  left: 100px;
+  font-family: "Copperplate", Fantasy;
+  color: #1c1d21;
+}
+#logout-button {
+  position: absolute;
+  top: 90px;
+  right: 30px;
+}
+#navbar {
+  display: none;
+}
+.recom {
+  font-family: "Roboto", sans-serif;
+  font-size: 2rem;
+}
+.recom-body {
+  top: 50px;
+  position: relative;
+  width: 100%;
+  background-color: #89ad97;
+  color: white;
+  min-height: 80vh;
+}
+.five {
+  height: 100%;
+  margin-top: 15px;
+  position: relative;
+  color: #1c1d21;
+}
+.recommendations {
+  position: absolute;
+  top: 10px;
+}
+#arrow {
+  height: 20%;
+}

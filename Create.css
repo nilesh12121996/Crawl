@@ -1,0 +1,11 @@
+.frmcnt {
+  margin: 0 auto;
+  width: 250px;
+}
+
+.form-center form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
